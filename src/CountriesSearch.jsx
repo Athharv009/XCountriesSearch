@@ -4,8 +4,8 @@ import "./CountriesSearch.css"
 const Card = ({ name, flag }) => {
     return (
         <div className="countryCard">
-            <img src={flag} alt={name} height={"85px"} width={"85px"} />
-            <h4>{name}</h4>
+            <img src={flag} alt={name} height={"80px"} width={"80px"} />
+            <h2>{name}</h2>
         </div>
     );
 };
@@ -31,7 +31,7 @@ const useDebounce = (value, delay) => {
 export default function CountriesSearch() {
     const [search, setSearch] = useState("");
     const [allCountries, setAllCountries] = useState([]);
-    const debouncedSearch = useDebounce(search, 2000);
+    const debouncedSearch = useDebounce(search, 4000);
 
     useEffect(() => {
         fetch(API)
